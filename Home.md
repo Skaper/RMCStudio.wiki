@@ -17,3 +17,12 @@
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wMmoUuqF9k8/0.jpg)](https://www.youtube.com/watch?v=wMmoUuqF9k8)
 
 ***
+
+* Full size R2D2 replica. Controlled by  program.
+Audio and video streaming, speech synthesis, RMCStudio sounds of r2d2
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OOwe5mRFg5I/0.jpg)](https://www.youtube.com/watch?v=OOwe5mRFg5I)
+
+***
+
+
