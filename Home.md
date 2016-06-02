@@ -1,0 +1,19 @@
+## Video demo:
+
+* RMC Studioю Pre-alfa. Play movements timeline:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/WBvHCe5XRUo/0.jpg)](https://www.youtube.com/watch?v=WBvHCe5XRUo)
+
+***
+
+* Avatar robot. PhoneBot. Controlled by a smartphone. Video and audio streaming. On the smartphone screen saver as of cute eye that can be changed.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/1PkV0eOdnyM/0.jpg)](https://www.youtube.com/watch?v=1PkV0eOdnyM)
+
+***
+
+* 4 wheel platform for robot avatar on your smartphone. 4 Omni wheels.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wMmoUuqF9k8/0.jpg)](https://www.youtube.com/watch?v=wMmoUuqF9k8)
+
+***
