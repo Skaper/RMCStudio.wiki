@@ -1,12 +1,12 @@
 ## Video demo:
 
-* RMC Studioю Pre-alfa. Play movements timeline:
+* RMC Studio Pre-alfa. Play movements timeline:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/WBvHCe5XRUo/0.jpg)](https://www.youtube.com/watch?v=WBvHCe5XRUo)
 
 ***
 
-* Avatar robot. PhoneBot. Controlled by a smartphone. Video and audio streaming. On the smartphone screen saver as of cute eye that can be changed.
+* Avatar robot. PhoneBot. Controlled by a smartphone. Video and audio streaming. There's a screensaver on the smartphone in a form of a cute-looking eyes that can be modified.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/1PkV0eOdnyM/0.jpg)](https://www.youtube.com/watch?v=1PkV0eOdnyM)
 
