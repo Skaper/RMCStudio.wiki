@@ -1,6 +1,6 @@
 ## Video demo:
 
-* RMC Studio Pre-alfa. Play movements timeline:
+* RMC Studio Pre-alfa. Set timeline events to trigger movements by the robot:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/WBvHCe5XRUo/0.jpg)](https://www.youtube.com/watch?v=WBvHCe5XRUo)
 
